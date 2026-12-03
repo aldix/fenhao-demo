@@ -564,5 +564,7 @@ form.quick button.q-save{width:100%;font-size:17px;padding:14px;border-radius:12
 
 /* Static export only: retain navigation layout without active links. */
 a[aria-disabled]{opacity:.45;cursor:default}
-.demo-nav{display:flex;flex-wrap:wrap;gap:8px 12px}
+.demo-nav{display:flex;flex-wrap:wrap;gap:8px 12px;margin-top:6px}
 .demo-nav a{text-decoration:underline}
+.demo-nav span{color:var(--muted)}
+.note .sub{margin:8px 0 0}
