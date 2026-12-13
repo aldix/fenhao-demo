@@ -568,3 +568,5 @@ a[aria-disabled]{opacity:.45;cursor:default}
 .demo-nav a{text-decoration:underline}
 .demo-nav span{color:var(--muted)}
 .note .sub{margin:8px 0 0}
+.demo-repo{margin:8px 0 0}
+.demo-repo a{text-decoration:underline;font-weight:600}
