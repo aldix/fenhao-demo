@@ -1,0 +1,122 @@
+<!doctype html>
+
+<html lang="zh-Hant">
+<head><meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; style-src &#x27;self&#x27;; style-src-attr &#x27;unsafe-inline&#x27;; img-src data:; script-src &#x27;none&#x27;; connect-src &#x27;none&#x27;; form-action &#x27;none&#x27;; base-uri &#x27;none&#x27;; object-src &#x27;none&#x27;">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+
+
+
+
+
+
+
+<title>結構型商品 · 分毫</title>
+
+<link rel="stylesheet" href="/fenhao-demo/assets/app.css">
+<meta name="description" content="一個虛構台北家庭十年的帳：淨值走勢、資產配置與每月收支。免安裝的唯讀展示；分毫本身開源，帳本存在自己的電腦。"><meta property="og:type" content="website"><meta property="og:site_name" content="分毫 Fenhao"><meta property="og:title" content="分毫 Fenhao｜存款、投資、房子和房貸放在同一本帳"><meta property="og:description" content="一個虛構台北家庭十年的帳：淨值走勢、資產配置與每月收支。免安裝的唯讀展示；分毫本身開源，帳本存在自己的電腦。"><meta property="og:image" content="https://raw.githubusercontent.com/aldix/fenhao/main/docs/screenshots/dashboard.png"><meta name="twitter:card" content="summary_large_image"></head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" title="Fenhao" href="/fenhao-demo/index.html">分毫</a>
+  <div class="refresh-form">
+    
+  </div>
+  <div class="topsearch" role="search">
+    <span class="demo-field"></span>
+  </div>
+  <nav aria-label="主選單"><div class="tabs"><a href="/fenhao-demo/index.html">總覽</a><a href="/fenhao-demo/entry.html">記一筆</a><a href="/fenhao-demo/page-3.html">帳戶</a><a href="/fenhao-demo/page-20.html">交易</a><a href="/fenhao-demo/investments.html">投資</a><a href="/fenhao-demo/recurring.html">週期<span class="navdot">7</span></a><a href="/fenhao-demo/spending.html">收支</a><a href="/fenhao-demo/page-18.html">報表</a></div>
+  <details class="more" id="navmore">
+    <summary class="here">結構型<span class="caret" aria-hidden="true">⌄</span></summary>
+    <div class="more-panel">
+      <div class="more-group more-primary"><div class="more-h">常用</div><a href="/fenhao-demo/index.html">總覽</a><a href="/fenhao-demo/entry.html">記一筆</a><a href="/fenhao-demo/page-3.html">帳戶</a><a href="/fenhao-demo/page-20.html">交易</a><a href="/fenhao-demo/investments.html">投資</a><a href="/fenhao-demo/recurring.html">週期<span class="navdot">7</span></a><a href="/fenhao-demo/spending.html">收支</a><a href="/fenhao-demo/page-18.html">報表</a></div>
+      <div class="more-group"><div class="more-h">記帳與資料</div><a href="/fenhao-demo/quick.html">快速記帳</a><a href="/fenhao-demo/page-17.html">信用卡</a><a aria-disabled="true">匯入</a><a aria-disabled="true">匯出</a><a aria-disabled="true">AI 代理</a><a aria-disabled="true">分類角色</a><a aria-disabled="true">設定</a></div><div class="more-group"><div class="more-h">資產</div><a href="/fenhao-demo/net-worth.html">淨值</a><a href="/fenhao-demo/page-5.html">配置</a><a href="/fenhao-demo/page-9.html">債券</a><a aria-current="page" href="/fenhao-demo/structured.html">結構型</a><a href="/fenhao-demo/page-12.html">配息</a><a href="/fenhao-demo/page-13.html">貸款</a><a href="/fenhao-demo/page-14.html">不動產</a><a href="/fenhao-demo/page-15.html">保單</a><a aria-disabled="true">退休金</a><a aria-disabled="true">人工報價</a></div><div class="more-group"><div class="more-h">分析</div><a href="/fenhao-demo/health.html">帳本健康度</a><a href="/fenhao-demo/page-6.html">體檢</a><a href="/fenhao-demo/page-11.html">稅務</a></div>
+    </div>
+  </details></nav>
+  
+</div></header>
+<main><aside class="note" aria-label="虛構示範"><strong>虛構示範帳本・唯讀</strong><p>一個虛構的台北家庭十年的帳：存款、投資、房子和房貸都在這一本。看淨值怎麼變、錢放在哪裡、每月收入花掉多少又剩下多少。</p><div class="demo-nav"><span>家庭資產與收支：</span><a href="/fenhao-demo/index.html">總覽</a> · <a href="/fenhao-demo/net-worth.html">淨值曲線</a> · <a href="/fenhao-demo/page-5.html">資產配置</a> · <a href="/fenhao-demo/spending.html">收支分析</a></div><div class="demo-nav"><span>信用卡對帳示範：</span><a href="/fenhao-demo/statement-demo.html">1. 漏記一筆</a> · <a href="/fenhao-demo/page-40.html">2. 補記後對上</a> · <a href="/fenhao-demo/page-41.html">3. 撤銷</a></div><p class="demo-repo">想記自己的帳？分毫免費、開源，帳本存在你自己的電腦上：<a href="https://github.com/aldix/fenhao">到 GitHub 看安裝方式</a></p><p class="sub">匯出時間：2026-12-16 12:46 UTC；帳本資料日期：2026-11-06。這些是存下來的頁面，表單和沒有存下來的連結都不能用。</p></aside><h1>結構型商品</h1><p class="sub">存續中的商品放在一起看：離轉換價多遠、一起下跌會怎樣、同一檔股票的合併曝險 · <a aria-disabled="true">增貸套利 →</a></p><section class="card"><div class="hero"><div><div class="tile-label">存續中的本金</div><div class="hero-num">1,071,147<span class="hero-cur">TWD</span></div></div><div><div class="tile-label">檔數</div><div class="tile-num ">3</div></div><div><div class="tile-label">FCN 下一期配息合計</div><div class="tile-num ">6,274 <span class="hero-cur">TWD</span></div></div><div><div class="tile-label">最近轉換價的緩衝</div><div class="tile-num pos">5.6%</div></div></div></section><section class="card" id="due"><header><h2>待入帳配息</h2><span class="hint">2 期預計入帳日已過 · 預計入帳日是用這一檔自己的入帳歷史推的，錢實際到了就可以過帳 · 金額可改，稅費預設 0 · 提前出場那一期按天數比例，請照銀行入帳金額改</span></header><div class="wrap"><table><thead><tr><th class="">配息日</th><th class="">預計入帳</th><th class="">商品</th><th class="num">配息金額</th><th class="">狀態</th><th class="">入帳日</th><th class="num">稅費</th><th class="">撥入</th><th class=""></th><th class=""></th></tr></thead><tbody><tr><td class=""><b>2026-11-17</b></td><td class=""><span class="nb">2026-11-19</span><br><span class="dim tiny">依此檔入帳歷史</span></td><td class="">結構型_Demo FCN A</td><td class="num"><span class="demo-field">105.00</span> <span class="dim tiny">USD</span><br><span class="dim tiny">年化 8.40%</span></td><td class=""><span class="flag">預計入帳日已過 27 天</span></td><td class=""><span class="demo-field">2026-12-16</span></td><td class="num"><span class="demo-field">0</span></td><td class=""><span class="demo-field">Bank A 外幣 USD</span></td><td class=""><div id="cp900014-2026-11-17"></div></td><td class=""><div style="display:inline">
+               
+               
+               
+               
+               </div></td></tr><tr><td class=""><b>2026-11-17</b></td><td class=""><span class="nb">2026-11-19</span><br><span class="dim tiny">依此檔入帳歷史</span></td><td class="">結構型_Demo FCN B</td><td class="num"><span class="demo-field">100.00</span> <span class="dim tiny">USD</span><br><span class="dim tiny">年化 12.00%</span></td><td class=""><span class="flag">預計入帳日已過 27 天</span></td><td class=""><span class="demo-field">2026-12-16</span></td><td class="num"><span class="demo-field">0</span></td><td class=""><span class="demo-field">Bank A 外幣 USD</span></td><td class=""><div id="cp900015-2026-11-17"></div></td><td class=""><div style="display:inline">
+               
+               
+               
+               
+               </div></td></tr><tr><td class=""><b>2026-12-17</b></td><td class=""><span class="nb">2026-12-19</span><br><span class="dim tiny">依此檔入帳歷史</span></td><td class="">結構型_Demo FCN A</td><td class="num"><span class="demo-field">105.00</span> <span class="dim tiny">USD</span><br><span class="dim tiny">年化 8.40%</span></td><td class=""><span class="dim">預計還有 3 天</span></td><td class=""><span class="demo-field">2026-12-19</span></td><td class="num"><span class="demo-field">0</span></td><td class=""><span class="demo-field">Bank A 外幣 USD</span></td><td class=""><div id="cp900014-2026-12-17"></div></td><td class=""><div style="display:inline">
+               
+               
+               
+               
+               </div></td></tr><tr><td class=""><b>2026-12-17</b></td><td class=""><span class="nb">2026-12-19</span><br><span class="dim tiny">依此檔入帳歷史</span></td><td class="">結構型_Demo FCN B</td><td class="num"><span class="demo-field">100.00</span> <span class="dim tiny">USD</span><br><span class="dim tiny">年化 12.00%</span></td><td class=""><span class="dim">預計還有 3 天</span></td><td class=""><span class="demo-field">2026-12-19</span></td><td class="num"><span class="demo-field">0</span></td><td class=""><span class="demo-field">Bank A 外幣 USD</span></td><td class=""><div id="cp900015-2026-12-17"></div></td><td class=""><div style="display:inline">
+               
+               
+               
+               
+               </div></td></tr><tr><td class=""><b>2027-01-10</b></td><td class=""><span class="nb">2027-01-12</span><br><span class="dim tiny">依此檔入帳歷史</span></td><td class="">結構型_Demo Range Accrual</td><td class="num"><span class="demo-field">48.21</span> <span class="dim tiny">USD</span><br><span class="dim tiny">年化 6.00%</span><br><span class="dim tiny">區間計息：已知 28 天中 9 天計息，全期 92 天，金額是估計 —— 請照銀行入帳金額改</span></td><td class=""><span class="dim">預計還有 27 天</span></td><td class=""><span class="demo-field">2027-01-12</span></td><td class="num"><span class="demo-field">0</span></td><td class=""><span class="demo-field">Bank A 外幣 USD</span></td><td class=""><div id="cp900016-2027-01-10"></div></td><td class=""><div style="display:inline">
+               
+               
+               
+               
+               </div></td></tr><tr><td class=""><b>2027-01-17</b></td><td class=""><span class="nb">2027-01-19</span><br><span class="dim tiny">依此檔入帳歷史</span></td><td class="">結構型_Demo FCN A</td><td class="num"><span class="demo-field">105.00</span> <span class="dim tiny">USD</span><br><span class="dim tiny">年化 8.40%</span></td><td class=""><span class="dim">預計還有 34 天</span></td><td class=""><span class="demo-field">2027-01-19</span></td><td class="num"><span class="demo-field">0</span></td><td class=""><span class="demo-field">Bank A 外幣 USD</span></td><td class=""><div id="cp900014-2027-01-17"></div></td><td class=""><div style="display:inline">
+               
+               
+               
+               
+               </div></td></tr><tr><td class=""><b>2027-01-17</b></td><td class=""><span class="nb">2027-01-19</span><br><span class="dim tiny">依此檔入帳歷史</span></td><td class="">結構型_Demo FCN B</td><td class="num"><span class="demo-field">100.00</span> <span class="dim tiny">USD</span><br><span class="dim tiny">年化 12.00%</span></td><td class=""><span class="dim">預計還有 34 天</span></td><td class=""><span class="demo-field">2027-01-19</span></td><td class="num"><span class="demo-field">0</span></td><td class=""><span class="demo-field">Bank A 外幣 USD</span></td><td class=""><div id="cp900015-2027-01-17"></div></td><td class=""><div style="display:inline">
+               
+               
+               
+               
+               </div></td></tr></tbody></table></div></section><section class="card" id="posted"><header><h2>最近入帳的配息</h2><span class="hint"></span></header><div class="wrap"><table><thead><tr><th class="">入帳日</th><th class="">項目</th><th class="">帳戶</th><th class="num">淨額</th><th class=""></th><th class=""></th></tr></thead><tbody><tr><td class=""><b>2026-10-19</b></td><td class=""><span class="clip" style="max-width:30em" title="2026-10-17 配息">2026-10-17 配息</span></td><td class=""><a href="/fenhao-demo/page-36.html">結構型_Demo FCN B</a></td><td class="num">100.00 <span class="dim tiny">USD</span></td><td class=""><span class="dim tiny">這次入帳寫了 2 筆</span></td><td class=""><div style="display:inline">
+           
+           
+           </div></td></tr><tr><td class=""><b>2026-10-19</b></td><td class=""><span class="clip" style="max-width:30em" title="2026-10-17 配息">2026-10-17 配息</span></td><td class=""><a href="/fenhao-demo/page-35.html">結構型_Demo FCN A</a></td><td class="num">105.00 <span class="dim tiny">USD</span></td><td class=""><span class="dim tiny">這次入帳寫了 2 筆</span></td><td class=""><div style="display:inline">
+           
+           
+           </div></td></tr><tr><td class=""><b>2026-10-12</b></td><td class=""><span class="clip" style="max-width:30em" title="2026-10-10 配息">2026-10-10 配息</span></td><td class=""><a href="/fenhao-demo/page-37.html">結構型_Demo Range Accrual</a></td><td class="num">148.37 <span class="dim tiny">USD</span></td><td class=""><span class="dim tiny">這次入帳寫了 2 筆</span></td><td class=""><div style="display:inline">
+           
+           
+           </div></td></tr><tr><td class=""><b>2026-09-19</b></td><td class=""><span class="clip" style="max-width:30em" title="2026-09-17 配息">2026-09-17 配息</span></td><td class=""><a href="/fenhao-demo/page-36.html">結構型_Demo FCN B</a></td><td class="num">100.00 <span class="dim tiny">USD</span></td><td class=""><span class="dim tiny">這次入帳寫了 2 筆</span></td><td class=""><div style="display:inline">
+           
+           
+           </div></td></tr><tr><td class=""><b>2026-09-19</b></td><td class=""><span class="clip" style="max-width:30em" title="2026-09-17 配息">2026-09-17 配息</span></td><td class=""><a href="/fenhao-demo/page-35.html">結構型_Demo FCN A</a></td><td class="num">105.00 <span class="dim tiny">USD</span></td><td class=""><span class="dim tiny">這次入帳寫了 2 筆</span></td><td class=""><div style="display:inline">
+           
+           
+           </div></td></tr><tr><td class=""><b>2026-08-19</b></td><td class=""><span class="clip" style="max-width:30em" title="2026-08-17 配息">2026-08-17 配息</span></td><td class=""><a href="/fenhao-demo/page-36.html">結構型_Demo FCN B</a></td><td class="num">100.00 <span class="dim tiny">USD</span></td><td class=""><span class="dim tiny">這次入帳寫了 2 筆</span></td><td class=""><div style="display:inline">
+           
+           
+           </div></td></tr><tr><td class=""><b>2026-08-19</b></td><td class=""><span class="clip" style="max-width:30em" title="2026-08-17 配息">2026-08-17 配息</span></td><td class=""><a href="/fenhao-demo/page-35.html">結構型_Demo FCN A</a></td><td class="num">105.00 <span class="dim tiny">USD</span></td><td class=""><span class="dim tiny">這次入帳寫了 2 筆</span></td><td class=""><div style="display:inline">
+           
+           
+           </div></td></tr><tr><td class=""><b>2026-07-19</b></td><td class=""><span class="clip" style="max-width:30em" title="2026-07-17 配息">2026-07-17 配息</span></td><td class=""><a href="/fenhao-demo/page-36.html">結構型_Demo FCN B</a></td><td class="num">100.00 <span class="dim tiny">USD</span></td><td class=""><span class="dim tiny">這次入帳寫了 2 筆</span></td><td class=""><div style="display:inline">
+           
+           
+           </div></td></tr><tr><td class=""><b>2026-07-12</b></td><td class=""><span class="clip" style="max-width:30em" title="2026-07-10 配息">2026-07-10 配息</span></td><td class=""><a href="/fenhao-demo/page-37.html">結構型_Demo Range Accrual</a></td><td class="num">150.00 <span class="dim tiny">USD</span></td><td class=""><span class="dim tiny">這次入帳寫了 2 筆</span></td><td class=""><div style="display:inline">
+           
+           
+           </div></td></tr><tr><td class=""><b>2026-06-19</b></td><td class=""><span class="clip" style="max-width:30em" title="2026-06-17 配息">2026-06-17 配息</span></td><td class=""><a href="/fenhao-demo/page-36.html">結構型_Demo FCN B</a></td><td class="num">100.00 <span class="dim tiny">USD</span></td><td class=""><span class="dim tiny">這次入帳寫了 2 筆</span></td><td class=""><div style="display:inline">
+           
+           
+           </div></td></tr><tr><td class=""><b>2026-05-19</b></td><td class=""><span class="clip" style="max-width:30em" title="2026-05-17 配息">2026-05-17 配息</span></td><td class=""><a href="/fenhao-demo/page-36.html">結構型_Demo FCN B</a></td><td class="num">100.00 <span class="dim tiny">USD</span></td><td class=""><span class="dim tiny">這次入帳寫了 2 筆</span></td><td class=""><div style="display:inline">
+           
+           
+           </div></td></tr><tr><td class=""><b>2026-04-19</b></td><td class=""><span class="clip" style="max-width:30em" title="2026-04-17 配息">2026-04-17 配息</span></td><td class=""><a href="/fenhao-demo/page-36.html">結構型_Demo FCN B</a></td><td class="num">100.00 <span class="dim tiny">USD</span></td><td class=""><span class="dim tiny">這次入帳寫了 2 筆</span></td><td class=""><div style="display:inline">
+           
+           
+           </div></td></tr><tr><td class=""><b>2026-04-12</b></td><td class=""><span class="clip" style="max-width:30em" title="2026-04-10 配息">2026-04-10 配息</span></td><td class=""><a href="/fenhao-demo/page-37.html">結構型_Demo Range Accrual</a></td><td class="num">150.00 <span class="dim tiny">USD</span></td><td class=""><span class="dim tiny">這次入帳寫了 2 筆</span></td><td class=""><div style="display:inline">
+           
+           
+           </div></td></tr><tr><td class=""><b>2026-01-12</b></td><td class=""><span class="clip" style="max-width:30em" title="2026-01-10 配息">2026-01-10 配息</span></td><td class=""><a href="/fenhao-demo/page-37.html">結構型_Demo Range Accrual</a></td><td class="num">150.00 <span class="dim tiny">USD</span></td><td class=""><span class="dim tiny">這次入帳寫了 2 筆</span></td><td class=""><div style="display:inline">
+           
+           
+           </div></td></tr><tr><td class=""><b>2025-10-12</b></td><td class=""><span class="clip" style="max-width:30em" title="2025-10-10 配息">2025-10-10 配息</span></td><td class=""><a href="/fenhao-demo/page-37.html">結構型_Demo Range Accrual</a></td><td class="num">150.00 <span class="dim tiny">USD</span></td><td class=""><span class="dim tiny">這次入帳寫了 2 筆</span></td><td class=""><div style="display:inline">
+           
+           
+           </div></td></tr></tbody></table></div></section><section class="card"><header><h2>壓力測試：所有標的同時下跌</h2></header><div class="wrap"><table><thead><tr><th class="">跌幅（相對今天）</th><th class="">會跌破轉換價的商品</th><th class="num">到期日若維持這個價位的損失</th></tr></thead><tbody><tr><td class="">維持現價</td><td class=""><span class="dim">無</span></td><td class="num"><span class="dim">0</span></td></tr><tr><td class="">-10%</td><td class="">DEMO-FCN-B</td><td class="num"><span class="pos">−14,402</span></td></tr><tr><td class="">-20%</td><td class="">DEMO-FCN-B</td><td class="num"><span class="pos">−46,806</span></td></tr><tr><td class="">-30%</td><td class="">DEMO-FCN-B</td><td class="num"><span class="pos">−79,211</span></td></tr><tr><td class="">-40%</td><td class="">DEMO-FCN-A、DEMO-FCN-B</td><td class="num"><span class="pos">−125,244</span></td></tr></tbody></table></div><div class="note"><div>假設最差標的在到期日收在這個價位、以實物交割收到股票：損失 = 本金 × (1 − 最終價/期初價 ÷ 轉換比例)。這是交割當天的市值損失，之後股價可能回升。期間內提前出場就沒有這個風險。</div></div></section><section class="card"><header><h2>標的合併曝險</h2></header><div class="wrap"><table><thead><tr><th class="">標的</th><th class="num">直接持股</th><th class="num">連結的結構型商品本金</th><th class="num">合計</th><th class="">商品</th></tr></thead><tbody><tr><td class="">Demo Summit Robotics <span class="dim tiny">DEMO-SMT</span></td><td class="num"><span class="dim">—</span></td><td class="num">765,105</td><td class="num"><b>765,105</b></td><td class="">DEMO-FCN-A、DEMO-FCN-B</td></tr><tr><td class="">Demo Lakeside Optics <span class="dim tiny">DEMO-LKS</span></td><td class="num"><span class="dim">—</span></td><td class="num">459,063</td><td class="num"><b>459,063</b></td><td class="">DEMO-FCN-A</td></tr><tr><td class="">Demo Orchard Devices <span class="dim tiny">DEMO-ORC</span></td><td class="num"><span class="dim">—</span></td><td class="num">306,042</td><td class="num"><b>306,042</b></td><td class="">DEMO-FCN-B</td></tr></tbody></table></div><div class="note"><div>結構型商品是「最差表現」計算，任何一檔標的大跌都會拖累整檔，所以每檔商品的本金對每個標的都算全額。這張表的合計不能加總成總曝險，它回答的是「這一檔股票大跌時，有多少錢會受影響」。</div></div></section><section class="card"><header><h2>DEMO-FCN-A</h2><span class="hint">Demo FCN A</span></header><div class="hero" style="margin-bottom:12px"><div><div class="tile-label">本金</div><div class="tile-num ">15,000 USD</div></div><div><div class="tile-label">年化配息</div><div class="tile-num ">8.40%</div></div><div><div class="tile-label">下一期配息</div><div class="tile-num ">105.00 <span class="hero-cur">2026-12-17</span></div></div><div><div class="tile-label">出場 / 轉換</div><div class="tile-num ">105% / 60.00%</div></div><div><div class="tile-label">觀察起日</div><div class="tile-num ">2026-08-17</div></div><div><div class="tile-label">到期</div><div class="tile-num ">2027-07-17</div></div><div><div class="tile-label">狀態</div><div class="tile-num "><span class="neg">安全</span></div></div></div><div class="wrap"><table><thead><tr><th class="">標的</th><th class="num">期初價</th><th class="num">最新價</th><th class="num">相對期初</th><th class="num">出場</th><th class="num">離轉換價</th></tr></thead><tbody><tr><td class="">Demo Summit Robotics <span class="dim tiny">DEMO-SMT</span></td><td class="num">112.00</td><td class="num">116.00 <span class="dim tiny">2026-11-06</span></td><td class="num"><span class="pos">103.6%</span></td><td class="num"><span class="neg">已鎖定 2026-08-26</span></td><td class="num">可再跌 42.1%</td></tr><tr><td class=""><b>Demo Lakeside Optics <span class="dim tiny">DEMO-LKS</span></b> <span class="tiny warnish">最差</span></td><td class="num">64.00</td><td class="num">62.10 <span class="dim tiny">2026-11-06</span></td><td class="num"><span class="neg">97.0%</span></td><td class="num">還要漲 8.2%</td><td class="num">可再跌 38.2%</td></tr></tbody></table></div><div class="tiny" style="margin-top:6px"><a href="/fenhao-demo/page-35.html">商品條款與股價走勢 →</a> · <a aria-disabled="true">修改條款</a></div></section><section class="card"><header><h2>DEMO-FCN-B</h2><span class="hint">Demo FCN B</span></header><div class="hero" style="margin-bottom:12px"><div><div class="tile-label">本金</div><div class="tile-num ">10,000 USD</div></div><div><div class="tile-label">年化配息</div><div class="tile-num ">12.00%</div></div><div><div class="tile-label">下一期配息</div><div class="tile-num ">100.00 <span class="hero-cur">2026-12-17</span></div></div><div><div class="tile-label">出場 / 轉換</div><div class="tile-num ">100% / 68.00%</div></div><div><div class="tile-label">觀察起日</div><div class="tile-num ">2026-04-17</div></div><div><div class="tile-label">到期</div><div class="tile-num ">2027-03-17</div></div><div><div class="tile-label">狀態</div><div class="tile-num "><span class="pos">接近轉換價</span></div></div></div><div class="wrap"><table><thead><tr><th class="">標的</th><th class="num">期初價</th><th class="num">最新價</th><th class="num">相對期初</th><th class="num">出場</th><th class="num">離轉換價</th></tr></thead><tbody><tr><td class="">Demo Summit Robotics <span class="dim tiny">DEMO-SMT</span></td><td class="num">120.00</td><td class="num">116.00 <span class="dim tiny">2026-11-06</span></td><td class="num"><span class="neg">96.7%</span></td><td class="num"><span class="neg">已鎖定 2026-08-26</span></td><td class="num">可再跌 29.7%</td></tr><tr><td class=""><b>Demo Orchard Devices <span class="dim tiny">DEMO-ORC</span></b> <span class="tiny warnish">最差</span></td><td class="num">80.00</td><td class="num">57.60 <span class="dim tiny">2026-11-06</span></td><td class="num"><span class="neg">72.0%</span></td><td class="num">還要漲 38.9%</td><td class="num">可再跌 5.6%</td></tr></tbody></table></div><div class="tiny" style="margin-top:6px"><a href="/fenhao-demo/page-36.html">商品條款與股價走勢 →</a> · <a aria-disabled="true">修改條款</a></div></section><section class="card"><header><h2>區間計息型（保本）</h2><span class="hint">本金到期 100% 返還，風險在配息，不在股價</span></header><div class="wrap"><table><thead><tr><th class="">商品</th><th class="num">本金</th><th class="">下一期配息</th><th class="">說明</th></tr></thead><tbody><tr><td class=""><a href="/fenhao-demo/page-37.html">DEMO-RA-1</a> <a class="tiny" aria-disabled="true">修改條款</a></td><td class="num">10,000 USD</td><td class=""><span class="nb">2027-01-10</span></td><td class=""><span class="clip" style="max-width:40em" title="6% × 參考利率在 4% 以下的天數比例">6% × 參考利率在 4% 以下的天數比例</span></td></tr></tbody></table></div></section><section class="card"><header><h2>所有商品的條款</h2><span class="hint">已出場、餘額為 0 的商品也在這裡</span></header><div class="wrap"><table><thead><tr><th class="">代碼</th><th class="">帳戶</th><th class="">類型</th><th class="">到期</th><th class=""></th></tr></thead><tbody><tr><td class="">DEMO-RA-1</td><td class=""><a href="/fenhao-demo/page-37.html">結構型_Demo Range Accrual</a></td><td class="">區間計息</td><td class="">2028-07-10</td><td class=""><a aria-disabled="true">修改條款 →</a></td></tr><tr><td class="">DEMO-FCN-A</td><td class=""><a href="/fenhao-demo/page-35.html">結構型_Demo FCN A</a></td><td class="">FCN</td><td class="">2027-07-17</td><td class=""><a aria-disabled="true">修改條款 →</a></td></tr><tr><td class="">DEMO-FCN-B</td><td class=""><a href="/fenhao-demo/page-36.html">結構型_Demo FCN B</a></td><td class="">FCN</td><td class="">2027-03-17</td><td class=""><a aria-disabled="true">修改條款 →</a></td></tr></tbody></table></div></section></main>
+
+</body></html>

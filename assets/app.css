@@ -523,9 +523,9 @@ div.quick{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:14px
 .quick-wrap{max-width:520px;margin:0 auto}
 .quick-wrap h1{display:flex;align-items:baseline;justify-content:space-between}
 .quick-wrap h1 a{font-size:12.5px;font-weight:400;color:var(--muted)}
-form.quick{display:flex;flex-direction:column;gap:14px}
-form.quick .f{display:flex;flex-direction:column;gap:5px;font-size:12px;color:var(--muted)}
-form.quick input[type=text],form.quick input[type=date],form.quick select{font-size:17px;padding:11px 12px;border-radius:10px;width:100%}
+.quick-wrap .quick{display:flex;flex-direction:column;gap:14px}
+.quick-wrap .quick .f{display:flex;flex-direction:column;gap:5px;font-size:12px;color:var(--muted)}
+.quick-wrap .quick input[type=text],.quick-wrap .quick input[type=date],.quick-wrap .quick select{font-size:17px;padding:11px 12px;border-radius:10px;width:100%}
 .q-seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--rule);border-radius:11px;padding:3px;background:var(--surface)}
 .q-seg label{position:relative}
 .q-seg input{position:absolute;opacity:0;inset:0}
@@ -539,10 +539,10 @@ form.quick input[type=text],form.quick input[type=date],form.quick select{font-s
   font-weight:600;padding:6px 0 !important;font-variant-numeric:tabular-nums;color:var(--ink)}
 .q-amount input:focus{outline:none}
 .q-amount .q-cur{color:var(--muted);font-size:14px}
-form.quick:has(input[name=type][value=expense]:checked) .q-amount input{color:var(--bad)}
-form.quick:has(input[name=type][value=income]:checked) .q-amount input{color:var(--good)}
-form.quick:has(input[name=type][value=expense]:checked) .q-only-income,
-form.quick:has(input[name=type][value=income]:checked) .q-only-expense{display:none}
+.quick-wrap .quick:has(input[name=type][value=expense]:checked) .q-amount input{color:var(--bad)}
+.quick-wrap .quick:has(input[name=type][value=income]:checked) .q-amount input{color:var(--good)}
+.quick-wrap .quick:has(input[name=type][value=expense]:checked) .q-only-income,
+.quick-wrap .quick:has(input[name=type][value=income]:checked) .q-only-expense{display:none}
 .q-chips{display:flex;flex-wrap:wrap;gap:7px}
 .q-chip{position:relative}
 .q-chip input{position:absolute;opacity:0;inset:0}
@@ -551,7 +551,7 @@ form.quick:has(input[name=type][value=income]:checked) .q-only-expense{display:n
 .q-chip input:checked + span{background:var(--ink);color:var(--plane);border-color:var(--ink)}
 .q-chip input:focus-visible + span{outline:2px solid var(--s0);outline-offset:1px}
 .q-row{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:10px}
-form.quick button.q-save{width:100%;font-size:17px;padding:14px;border-radius:12px;margin-top:4px}
+.quick-wrap .quick button.q-save{width:100%;font-size:17px;padding:14px;border-radius:12px;margin-top:4px}
 /* Top of the screen: at the bottom it sat on the save button, and a phone's
    keyboard covers the bottom anyway. Over the sticky header for six seconds. */
 .q-toast{position:fixed;left:12px;right:12px;top:max(10px,env(safe-area-inset-top));margin:0 auto;width:fit-content;
@@ -561,6 +561,20 @@ form.quick button.q-save{width:100%;font-size:17px;padding:14px;border-radius:12
 @keyframes q-toast{0%{opacity:0;transform:translateY(-8px)}5%,85%{opacity:1;transform:none}
   100%{opacity:0;visibility:hidden}}
 @media (prefers-reduced-motion:reduce){.q-toast{animation:none}}
+
+/* Static export only: entry forms as filled-in pictures of themselves. */
+.entry-grid .demo-field,.quick .f>.demo-field{display:block;min-height:1.5em;box-sizing:content-box;font-size:15px;padding:9px 11px;border:1px solid var(--rule);border-radius:9px;background:var(--surface);color:var(--ink)}
+.quick .f>.demo-field{font-size:17px;padding:11px 12px;border-radius:10px}
+.q-amount .demo-field{flex:1;font-size:34px;font-weight:600;padding:6px 0;color:var(--bad)}
+.seg-btn .demo-checkbox,.q-seg .demo-checkbox,.q-chip .demo-checkbox{display:none}
+.seg-btn span,.q-seg span,.q-chip span{cursor:default}
+.seg-btn .demo-checkbox[aria-label=已選]+span,.q-seg .demo-checkbox[aria-label=已選]+span,.q-chip .demo-checkbox[aria-label=已選]+span{background:var(--ink);color:var(--plane);border-color:var(--ink);font-weight:600}
+/* The example is an expense, so only the expense categories show, as in the app. */
+.quick .q-only-income{display:none}
+.quick-wrap .quick{align-items:stretch;flex-wrap:nowrap}
+.quick .demo-field:empty{display:none}
+.demo-nosave{margin:0 0 4px;font-size:15px}
+.demo-nosave~strong{display:block;margin-top:12px}
 
 /* Static export only: retain navigation layout without active links. */
 a[aria-disabled]{opacity:.45;cursor:default}
